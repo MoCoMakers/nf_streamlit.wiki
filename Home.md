@@ -1,9 +1,3 @@
-This section is a work in progress. 
-
-In the meantime, please request the application password by sending an email to matt@mocomakers.com
-
-Please send that email any questions as well. Best of luck on your research!
-This section is a work in progress. Please check again in a few days for additional information. In the meantime, please send all relevant questions to matt@mocomakers.com
 Welcome to our wiki! This is a guide to navigating the website, and should answer all of your questions. However, feel free to email matt@mocomakers.com if you have any remaining questions.
 
 ## Getting Started
