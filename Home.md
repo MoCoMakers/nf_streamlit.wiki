@@ -10,3 +10,7 @@ The recommended browser to run this app on is chrome, but any browser will work.
 5. Lastly, select the reference and test cell lines that are to be included in the visuals. The website may take some time to refresh.
 
 That's it! Now you are able to view the data. NOTE: At the bottom of the main page there are options to download data as CSV files. 
+
+
+Guide:
+[Operations](https://github.com/MoCoMakers/nf_streamlit/wiki/Operations)
