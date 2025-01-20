@@ -12,5 +12,5 @@ The recommended browser to run this app on is chrome, but any browser will work.
 That's it! Now you are able to view the data. NOTE: At the bottom of the main page there are options to download data as CSV files. 
 
 
-Guide:
+# Project Knowledge Base:
 [Operations](https://github.com/MoCoMakers/nf_streamlit/wiki/Operations)
