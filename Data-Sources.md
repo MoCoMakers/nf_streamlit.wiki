@@ -5,3 +5,5 @@
 ## Upcoming/Propspective Data Sources
 1. BioGrid - https://thebiogrid.org/
 1. SynLethDB - https://synlethdb.sist.shanghaitech.edu.cn
+1. String
+1. Stitch
