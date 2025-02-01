@@ -10,11 +10,11 @@
 
 
 # Data Warehouse
-## Table Naming Convention
-TYPE_SOURCE_NAME ie>>
-TYPE: src (source), im (intermediate), fnl (final)
-SOURCE:
-g2p - guide2phamacology
-dep - DepMap 
-etc..
-NAME - the actual table table name
+## Table Naming Convention <br>
+TYPE_SOURCE_NAME ie>><br>
+TYPE: src (source), im (intermediate), fnl (final)<br>
+SOURCE:<br>
+g2p - guide2phamacology<br>
+dep - DepMap <br>
+etc..<br>
+NAME - the actual table table name<br>
