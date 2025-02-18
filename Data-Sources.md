@@ -21,8 +21,8 @@ etc..<br>
 NAME - the actual table table name<br>
 
 ## Established Data sources:
-im_dep_sprime_secondary_dose_curve - 19Q4 secondary-screen-dose-response-curve-parameters.csv
-im_dep_sprime_damaging_mutations - 24Q2 OmicsSomaticMutationsMatrixDamaging.csv
-im_sprime_solved_s_prime
-im_sprime_s_prime_with_mutations
-fnl_sprime_pooled_delta_sprime
+im_dep_sprime_secondary_dose_curve - 19Q4 secondary-screen-dose-response-curve-parameters.csv<br>
+im_dep_sprime_damaging_mutations - 24Q2 OmicsSomaticMutationsMatrixDamaging.csv<br>
+im_sprime_solved_s_prime<br>
+im_sprime_s_prime_with_mutations<br>
+fnl_sprime_pooled_delta_sprime<br>
