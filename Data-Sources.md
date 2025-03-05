@@ -7,6 +7,7 @@
 1. SynLethDB - https://synlethdb.sist.shanghaitech.edu.cn
 1. String
 1. Stitch
+1. CREAMIST - https://creammist.mtms.dev/ - an integrative probabilistic database for cancer drug response prediction
 
 
 # Data Warehouse
