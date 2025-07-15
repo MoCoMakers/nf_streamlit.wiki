@@ -8,6 +8,7 @@
 1. String
 1. Stitch
 1. CREAMIST - https://creammist.mtms.dev/ - an integrative probabilistic database for cancer drug response prediction
+1. Reactome would be good for mechanisms of action, it could be joined with ChemBL for info on drugs themselves.
 
 
 # Data Warehouse
