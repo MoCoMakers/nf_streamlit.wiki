@@ -31,6 +31,8 @@ fnl_sprime_pooled_delta_sprime<br>
 
 
 ## Raw Data - 
+
+### DepMap Data Sets
 DepMap - We use Prism19Q4 
 Downloads -> All Data (tab) -> PRISM Repurposing Secondary Screen (dropdown value) - > sendary-screen-dose-response-curve-parameteres
 https://depmap.org/portal/data_page/?tab=allData&releasename=PRISM%20Secondary%20Repurposing%2020Q2&filename=secondary-screen-dose-response-curve-parameters.csv
@@ -71,3 +73,33 @@ DepMap Public (dropdown) -> Version: DepMap Public 24Q2 (dropdown)
 
 
 Rows represent gene IDs, and columns are CCLE cell lines (eg ACH‑000007)  - the values in the matrix then are the number of 'damaged' alleles between 0,1, or 2 out of 2 possible alleles. This data is merged with drug outcomes data to find trend effects by mutation (groups where 2/2 alleles are damaged compared to groups where 0/2 are damaged; at this time 1/2 is ignored for having indeterminate behavior).
+
+### Synapse NF1 datasets:
+<!DOCTYPE><HTML><HEAD></HEAD><BODY><!--StartFragment -->
+Field | Definition | Data Type | Example
+-- | -- | -- | --
+NCGC protocol | Assay or protocol identifier used by NCGC | string | s‑ntap‑1PNO‑1
+NCGC SID | Substance ID assigned by NCGC | string | NCGC00013226‑15
+Cell line | Name of the cell line tested | string | ipNF02.3 2l
+CRC | Curve response class | integer | 4
+LAC50 | Log AC50 value | numeric | −4.429209439
+HILL | Hill slope of the dose–response curve | numeric | 4.954917313
+INF | Top asymptote (infinite concentration response) | numeric | 92.59926802
+ZERO | Bottom asymptote (zero concentration response) | numeric | 102.6075896
+MAXR | Maximum response observed | numeric | 94.93398829
+FAUC | Fitted area under the curve | numeric | 491.1035453
+TAUC | Total area under the curve | numeric | 492.7357905
+R2 | Goodness‑of‑fit for the curve | numeric | 0.432470526
+PHILL | Pseudo‑Hill coefficient | numeric | 0.323786031
+NPT | Number of points tested | integer | 11
+DATA0–DATA10 | Raw response values at each dose | numeric | 99.10758963
+C0–C10 | Concentration values for each dose | numeric | 0.000780415
+name | Compound name | string | Stelazine / trifluoperzine
+target | Known or predicted biological target | string | DRD2
+smi | SMILES chemical structure | string | CN1CCN(CCCN2C3=C(SC4=C2C=C(C=C4)C(F)(F)F)C=CC=C3)CC1
+
+
+<!--EndFragment --></BODY></HTML>
+
+Note that all data is from Synapse project syn5522627 -  https://sageb.io/OtGe5S
+Each cell line has it's own data file, so you need to know which files you are working with, refer to the original paper for a table of which cell lines are what (also in the project's metadata file) - https://pubmed.ncbi.nlm.nih.gov/38136356/
